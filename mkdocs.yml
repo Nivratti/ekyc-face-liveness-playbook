@@ -1,202 +1,249 @@
-site_name: "Face Liveness Docs"
-site_description: "Simple main guide plus deep reference for face liveness in eKYC"
-site_author: "eKYC Solutions"
+# Zensical documentation site (MkDocs-compatible configuration).
+# Same theme and top bar as face-liveness-docs, face-recognition-docs and face-deepfake-detection-docs.
+site_name: Face Liveness Playbook
+site_url: https://nivratti.github.io/ekyc-face-liveness-playbook/
+site_description: How to check that a real person is in front of the camera. Attacks, capture, models, testing, standards and operations for eKYC.
+copyright: >-
+  Face Liveness Playbook · <a href="https://github.com/Nivratti/ekyc-face-liveness-playbook">Improve it on GitHub</a>
+site_dir: site
+docs_dir: docs
+strict: true
 
 theme:
   name: material
+  variant: modern
+  language: en
+  logo: assets/images/logo.svg
+  favicon: assets/images/logo.svg
+  font: false                    # system fonts; the pages load nothing from a font service
+  # System appearance is the default, with explicit light/dark overrides.
+  # Users can cycle through System -> Light -> Dark -> System.
   palette:
-    - scheme: default
-      primary: indigo
-      accent: deep purple
+    - media: "(prefers-color-scheme)"
+      primary: custom
+      accent: custom
       toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - scheme: slate
-      primary: indigo
-      accent: deep purple
-      toggle:
-        icon: material/brightness-4
+        icon: lucide/sun-moon
         name: Switch to light mode
-  font:
-    text: Inter
-    code: JetBrains Mono
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/sun
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/moon
+        name: Switch to system preference
   features:
     - navigation.tabs
-    - navigation.tabs.sticky
-    - navigation.sections
-    - navigation.expand
-    - navigation.path
-    - navigation.top
     - navigation.footer
+    - navigation.top
     - toc.follow
-    - search.suggest
-    - search.highlight
-    - content.tabs.link
     - content.code.copy
-  icon:
-    repo: fontawesome/brands/github
+    - content.tabs.link
+    - search.highlight
 
-markdown_extensions:
-  - admonition
-  - pymdownx.details
-  - pymdownx.superfences:
-      custom_fences:
-        - name: mermaid
-          class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
-  - pymdownx.tabbed:
-      alternate_style: true
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - pymdownx.tasklist:
-      custom_checkbox: true
-  - pymdownx.highlight:
-      anchor_linenums: true
-  - pymdownx.inlinehilite
-  - pymdownx.snippets
-  - pymdownx.critic
-  - pymdownx.caret
-  - pymdownx.keys
-  - pymdownx.mark
-  - pymdownx.tilde
-  - attr_list
-  - md_in_html
-  - tables
-  - footnotes
-  - def_list
-  - toc:
-      permalink: true
-      toc_depth: 3
+extra:
+  generator: false
+extra_css: [assets/style.css]        # same component set as the other docs sites, with the prefix pb-
+extra_javascript: [assets/tools.js]  # calculators and chart tooltips, no external requests
 
 plugins:
   - search
-  - tags
+  - redirects:                      # the 99 pages of the first edition
+      redirect_maps:
+        # Old start pages
+        00-overview.md: basics/what-is-liveness.md
+        01-face-liveness-guide.md: basics/what-is-liveness.md
+        01-introduction/what-is-face-liveness.md: basics/what-is-liveness.md
+        02-ekyc-integration.md: basics/ekyc-flow.md
+        01-introduction/ekyc-pipeline.md: basics/ekyc-flow.md
+        01-introduction/why-it-matters.md: attacks/incidents.md
+        01-introduction/glossary.md: basics/glossary.md
+        appendix/A1-key-terms.md: basics/glossary.md
+        20-faq.md: basics/faq.md
+        appendix/A7-references.md: index.md
+        # Methods
+        02-fundamentals/passive-liveness.md: basics/methods.md
+        02-fundamentals/active-liveness.md: basics/methods.md
+        02-fundamentals/hybrid-liveness.md: basics/methods.md
+        02-fundamentals/hardware-assisted.md: basics/methods.md#extra-sensors
+        02-fundamentals/comparison-matrix.md: basics/methods.md#compare-them
+        # Attacks
+        appendix/A2-attack-taxonomy.md: attacks/attack-map.md
+        appendix/A8-attack-coverage-matrix.md: attacks/attack-map.md#which-control-stops-which-attack
+        03-attack-landscape/taxonomy-overview.md: attacks/catalogue.md
+        03-attack-landscape/physical-attacks.md: attacks/presentation.md
+        03-attack-landscape/digital-attacks.md: attacks/injection.md
+        03-attack-landscape/deepfakes.md: attacks/deepfakes.md
+        03-attack-landscape/ai-generative-attacks.md: attacks/deepfakes.md
+        03-attack-landscape/social-engineering.md: attacks/process.md
+        03-attack-landscape/adversarial-ml.md: attacks/model.md
+        10-business-strategy/case-studies.md: attacks/incidents.md
+        # Build
+        03-deployment-guide.md: build/architecture.md
+        23-system-architecture.md: build/architecture.md
+        04-technical-architecture/system-overview.md: build/architecture.md
+        04-technical-architecture/server-side.md: build/architecture.md
+        04-technical-architecture/integration-patterns.md: build/architecture.md
+        06-deployment-operations/infrastructure.md: build/architecture.md#plan-the-capacity
+        06-deployment-operations/network-bandwidth.md: build/architecture.md#plan-the-waiting-time
+        04-technical-architecture/client-side.md: build/capture.md
+        06-deployment-operations/input-quality.md: build/capture.md
+        06-deployment-operations/ux-patterns.md: build/capture.md#guide-the-person
+        18-device-and-platform-matrix.md: build/devices.md
+        06-deployment-operations/device-platform.md: build/devices.md
+        06-api-and-response-examples.md: build/api.md
+        06-deployment-operations/error-handling.md: build/api.md#what-each-status-means
+        07-decision-logic.md: build/decisions.md
+        17-security-hardening.md: build/security.md
+        09-security-privacy/security-hardening.md: build/security.md
+        09-security-privacy/anti-fraud.md: build/security.md
+        appendix/A5-security-and-privacy.md: build/security.md
+        # Models
+        04-technical-architecture/model-training.md: models/training.md
+        appendix/A10-experiment-design.md: models/training.md#run-fair-experiments
+        appendices/research-papers.md: models/training.md#read-more
+        13-dataset-strategy.md: models/data.md
+        appendix/A9-data-collection-and-labeling.md: models/data.md
+        08-quality-testing/datasets.md: models/datasets.md
+        14-score-calibration-and-thresholding.md: models/calibration.md
+        11-advanced-topics.md: models/fusion.md
+        12-fusion-and-meta-model.md: models/fusion.md
+        04-technical-architecture/score-fusion.md: models/fusion.md
+        # Testing
+        appendix/A3-metrics-and-evaluation.md: testing/metrics.md
+        08-quality-testing/performance-metrics.md: testing/metrics.md
+        08-evaluation-playbook.md: testing/test-plan.md
+        08-quality-testing/testing-methodology.md: testing/test-plan.md
+        08-quality-testing/edge-cases.md: testing/test-plan.md#do-not-forget-these-cases
+        08-quality-testing/red-team.md: testing/red-team.md
+        08-quality-testing/demographic-performance.md: testing/fairness.md
+        05-standards-compliance/bias-fairness.md: testing/fairness.md
+        15-error-analysis.md: testing/error-analysis.md
+        # Operations
+        04-best-practices.md: operations/go-live.md
+        appendices/go-live-checklist.md: operations/go-live.md
+        10-business-strategy/implementation-roadmap.md: operations/rollout.md
+        16-monitoring-and-operations.md: operations/monitoring.md
+        06-deployment-operations/monitoring.md: operations/monitoring.md
+        19-model-governance.md: operations/model-updates.md
+        06-deployment-operations/model-updates.md: operations/model-updates.md
+        09-common-failures.md: operations/troubleshooting.md
+        21-troubleshooting.md: operations/troubleshooting.md
+        09-security-privacy/incident-response.md: operations/incident-response.md
+        # Standards
+        appendix/A4-standards-and-compliance.md: standards/standards-map.md
+        10-business-strategy/future-trends.md: standards/standards-map.md
+        05-standards-compliance/iso-30107.md: standards/iso-30107.md
+        05-standards-compliance/ibeta.md: standards/lab-tests.md
+        appendices/ibeta-pai-species.md: standards/lab-tests.md
+        05-standards-compliance/fido.md: standards/lab-tests.md#fido-face-verification
+        05-standards-compliance/nist.md: standards/nist.md
+        05-standards-compliance/regional-regulations.md: standards/regulations.md
+        appendices/regulatory-links.md: standards/regulations.md
+        09-security-privacy/privacy.md: standards/privacy.md
+        # Planning
+        05-real-world-examples.md: planning/use-cases.md
+        10-product-guide.md: planning/use-cases.md
+        22-case-studies.md: planning/use-cases.md
+        07-banking-use-cases/account-opening.md: planning/use-cases.md#open-an-account
+        07-banking-use-cases/video-kyc.md: planning/use-cases.md#video-kyc-with-an-agent
+        07-banking-use-cases/transaction-auth.md: planning/use-cases.md#approve-a-large-transfer
+        07-banking-use-cases/account-recovery.md: planning/use-cases.md#recover-an-account
+        07-banking-use-cases/loan-disbursement.md: planning/use-cases.md#pay-out-a-loan
+        07-banking-use-cases/agent-kiosk.md: planning/use-cases.md#kiosk-or-field-agent
+        07-banking-use-cases/cross-border.md: planning/use-cases.md#customers-from-other-countries
+        10-business-strategy/build-vs-buy.md: planning/build-or-buy.md
+        10-business-strategy/vendor-evaluation.md: planning/vendors.md
+        appendix/A6-vendor-evaluation-checklist.md: planning/vendors.md
+        appendices/rfp-template.md: planning/vendors.md#questions-to-send
+        09-security-privacy/legal-framework.md: planning/vendors.md#clauses-for-the-contract
+        10-business-strategy/cost-roi.md: planning/business-case.md
 
-extra_javascript:
-  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
-  - javascripts/mermaid.js
-
-extra:
-  social:
-    - icon: fontawesome/brands/linkedin
-      link: "#"
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:              # no line anchors: they put an empty link in front of every line
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:               # --8<-- "retries.svg" puts a chart into the page
+      base_path: [docs/assets/charts]
+      check_paths: true
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: zensical.extensions.emoji.twemoji
+      emoji_generator: zensical.extensions.emoji.to_svg
+  - pymdownx.tabbed:
+      alternate_style: true
 
 nav:
   - Home: index.md
-
-  - Start Here:
-    - "00. Overview": 00-overview.md
-    - "01. Face Liveness Guide": 01-face-liveness-guide.md
-    - "02. eKYC Integration": 02-ekyc-integration.md
-    - "03. Deployment Guide": 03-deployment-guide.md
-    - "04. Best Practices": 04-best-practices.md
-    - "05. Real-World Examples": 05-real-world-examples.md
-    - "06. API and Response Examples": 06-api-and-response-examples.md
-    - "07. Decision Logic": 07-decision-logic.md
-    - "08. Evaluation Playbook": 08-evaluation-playbook.md
-    - "09. Common Failures": 09-common-failures.md
-    - "10. Product Guide": 10-product-guide.md
-    - "11. Advanced Topics": 11-advanced-topics.md
-    - "12. Fusion and Meta-Model": 12-fusion-and-meta-model.md
-    - "13. Dataset Strategy": 13-dataset-strategy.md
-    - "14. Score Calibration and Thresholding": 14-score-calibration-and-thresholding.md
-    - "15. Error Analysis": 15-error-analysis.md
-    - "16. Monitoring and Operations": 16-monitoring-and-operations.md
-    - "17. Security Hardening": 17-security-hardening.md
-    - "18. Device and Platform Matrix": 18-device-and-platform-matrix.md
-    - "19. Model Governance": 19-model-governance.md
-    - "20. FAQ": 20-faq.md
-    - "21. Troubleshooting": 21-troubleshooting.md
-    - "22. Case Studies": 22-case-studies.md
-    - "23. System Architecture": 23-system-architecture.md
-
-  - Appendix:
-    - "A1. Key Terms": appendix/A1-key-terms.md
-    - "A2. Attack Taxonomy": appendix/A2-attack-taxonomy.md
-    - "A3. Metrics and Evaluation": appendix/A3-metrics-and-evaluation.md
-    - "A4. Standards and Compliance": appendix/A4-standards-and-compliance.md
-    - "A5. Security and Privacy": appendix/A5-security-and-privacy.md
-    - "A6. Vendor Evaluation Checklist": appendix/A6-vendor-evaluation-checklist.md
-    - "A7. References": appendix/A7-references.md
-    - "A8. Attack Coverage Matrix": appendix/A8-attack-coverage-matrix.md
-    - "A9. Data Collection and Labeling": appendix/A9-data-collection-and-labeling.md
-    - "A10. Experiment Design": appendix/A10-experiment-design.md
-
-  - Deep Reference by Topic:
-    - Foundations:
-      - "What Is Face Liveness?": 01-introduction/what-is-face-liveness.md
-      - "Why It Matters": 01-introduction/why-it-matters.md
-      - "The eKYC Pipeline": 01-introduction/ekyc-pipeline.md
-      - "Glossary": 01-introduction/glossary.md
-    - Liveness Methods:
-      - "Active Liveness": 02-fundamentals/active-liveness.md
-      - "Passive Liveness": 02-fundamentals/passive-liveness.md
-      - "Hybrid Liveness": 02-fundamentals/hybrid-liveness.md
-      - "Hardware-Assisted": 02-fundamentals/hardware-assisted.md
-      - "Comparison Matrix": 02-fundamentals/comparison-matrix.md
-    - Attack Landscape:
-      - "Taxonomy Overview": 03-attack-landscape/taxonomy-overview.md
-      - "Physical Attacks": 03-attack-landscape/physical-attacks.md
-      - "Digital Attacks": 03-attack-landscape/digital-attacks.md
-      - "AI & Generative Attacks": 03-attack-landscape/ai-generative-attacks.md
-      - "Deepfakes": 03-attack-landscape/deepfakes.md
-      - "Social Engineering": 03-attack-landscape/social-engineering.md
-      - "Adversarial ML": 03-attack-landscape/adversarial-ml.md
-    - Technical Architecture:
-      - "System Overview": 04-technical-architecture/system-overview.md
-      - "Client Side": 04-technical-architecture/client-side.md
-      - "Server Side": 04-technical-architecture/server-side.md
-      - "Model Training": 04-technical-architecture/model-training.md
-      - "Score Fusion": 04-technical-architecture/score-fusion.md
-      - "Integration Patterns": 04-technical-architecture/integration-patterns.md
-    - Standards and Compliance:
-      - "ISO 30107": 05-standards-compliance/iso-30107.md
-      - "iBeta": 05-standards-compliance/ibeta.md
-      - "NIST": 05-standards-compliance/nist.md
-      - "FIDO": 05-standards-compliance/fido.md
-      - "Regional Regulations": 05-standards-compliance/regional-regulations.md
-      - "Bias and Fairness": 05-standards-compliance/bias-fairness.md
-    - Deployment and Operations:
-      - "Input Quality": 06-deployment-operations/input-quality.md
-      - "Device and Platform": 06-deployment-operations/device-platform.md
-      - "Infrastructure": 06-deployment-operations/infrastructure.md
-      - "UX Patterns": 06-deployment-operations/ux-patterns.md
-      - "Error Handling": 06-deployment-operations/error-handling.md
-      - "Monitoring": 06-deployment-operations/monitoring.md
-      - "Model Updates": 06-deployment-operations/model-updates.md
-      - "Network and Bandwidth": 06-deployment-operations/network-bandwidth.md
-    - Banking Use Cases:
-      - "Account Opening": 07-banking-use-cases/account-opening.md
-      - "Transaction Authentication": 07-banking-use-cases/transaction-auth.md
-      - "Video KYC": 07-banking-use-cases/video-kyc.md
-      - "Loan Disbursement": 07-banking-use-cases/loan-disbursement.md
-      - "Account Recovery": 07-banking-use-cases/account-recovery.md
-      - "Agent and Kiosk": 07-banking-use-cases/agent-kiosk.md
-      - "Cross-Border": 07-banking-use-cases/cross-border.md
-    - Quality and Testing:
-      - "Performance Metrics": 08-quality-testing/performance-metrics.md
-      - "Testing Methodology": 08-quality-testing/testing-methodology.md
-      - "Red Team": 08-quality-testing/red-team.md
-      - "Edge Cases": 08-quality-testing/edge-cases.md
-      - "Demographic Performance": 08-quality-testing/demographic-performance.md
-      - "Datasets": 08-quality-testing/datasets.md
-    - Security and Privacy:
-      - "Security Hardening": 09-security-privacy/security-hardening.md
-      - "Anti-Fraud": 09-security-privacy/anti-fraud.md
-      - "Privacy": 09-security-privacy/privacy.md
-      - "Incident Response": 09-security-privacy/incident-response.md
-      - "Legal Framework": 09-security-privacy/legal-framework.md
-    - Business Strategy:
-      - "Build vs Buy": 10-business-strategy/build-vs-buy.md
-      - "Vendor Evaluation": 10-business-strategy/vendor-evaluation.md
-      - "Cost and ROI": 10-business-strategy/cost-roi.md
-      - "Implementation Roadmap": 10-business-strategy/implementation-roadmap.md
-      - "Case Studies": 10-business-strategy/case-studies.md
-      - "Future Trends": 10-business-strategy/future-trends.md
-    - Legacy Appendices:
-      - "RFP Template": appendices/rfp-template.md
-      - "iBeta PAI Species": appendices/ibeta-pai-species.md
-      - "Regulatory Links": appendices/regulatory-links.md
-      - "Research Papers": appendices/research-papers.md
-      - "Go-Live Checklist": appendices/go-live-checklist.md
+  - Basics:
+      - What face liveness is: basics/what-is-liveness.md
+      - Where it fits in eKYC: basics/ekyc-flow.md
+      - Passive, active and hybrid: basics/methods.md
+      - How spoofs are detected: basics/signals.md
+      - Key terms: basics/glossary.md
+      - Common questions: basics/faq.md
+  - Attacks:
+      - Attack map: attacks/attack-map.md
+      - Presentation attacks: attacks/presentation.md
+      - Injection attacks: attacks/injection.md
+      - Deepfakes and generated faces: attacks/deepfakes.md
+      - People and process: attacks/process.md
+      - Attacks on the model: attacks/model.md
+      - Real incidents: attacks/incidents.md
+      - Attack catalogue: attacks/catalogue.md
+  - Build:
+      - System architecture: build/architecture.md
+      - Capture and quality: build/capture.md
+      - Devices and browsers: build/devices.md
+      - API design: build/api.md
+      - Decisions and retries: build/decisions.md
+      - Security hardening: build/security.md
+  - Models:
+      - Train a liveness model: models/training.md
+      - Data strategy: models/data.md
+      - Public datasets: models/datasets.md
+      - Calibration and thresholds: models/calibration.md
+      - Score fusion: models/fusion.md
+  - Testing:
+      - Metrics: testing/metrics.md
+      - Test plan: testing/test-plan.md
+      - Red team: testing/red-team.md
+      - Fairness: testing/fairness.md
+      - Error analysis: testing/error-analysis.md
+  - Operations:
+      - Rollout: operations/rollout.md
+      - Go-live checklist: operations/go-live.md
+      - Monitoring: operations/monitoring.md
+      - Model updates: operations/model-updates.md
+      - Troubleshooting: operations/troubleshooting.md
+      - Incident response: operations/incident-response.md
+  - Standards:
+      - Standards map: standards/standards-map.md
+      - ISO/IEC 30107: standards/iso-30107.md
+      - Lab tests and letters: standards/lab-tests.md
+      - Injection testing: standards/injection-testing.md
+      - NIST: standards/nist.md
+      - Regulations by region: standards/regulations.md
+      - Privacy: standards/privacy.md
+  - Planning:
+      - Use cases: planning/use-cases.md
+      - Build or buy: planning/build-or-buy.md
+      - Choose a vendor: planning/vendors.md
+      - Business case: planning/business-case.md

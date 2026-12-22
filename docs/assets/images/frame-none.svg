@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6fb"/><stop offset="1" stop-color="#eef2fb"/></linearGradient>
+  <clipPath id="c"><rect width="200" height="240" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="200" height="240" fill="url(#bg)"/>
+  <rect x="122" y="30" width="58" height="70" rx="6" fill="#f8fafc" opacity=".75"/>
+  <path d="M151 30v70M122 65h58" stroke="#dfe6fb" stroke-width="3"/>
+  <rect y="190" width="200" height="50" fill="#d7def3"/>
+  <rect x="34" y="140" width="62" height="50" rx="6" fill="#c7d0ea"/><rect x="44" y="112" width="42" height="34" rx="5" fill="#cfd7ef"/>
+  <ellipse cx="100" cy="104" rx="46" ry="58" fill="none" stroke="#94a3b8" stroke-width="3" stroke-dasharray="6 6" opacity=".95"/>
+  <path d="M18 44V26a8 8 0 0 1 8-8h18" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".9"/><path d="M156 18h18a8 8 0 0 1 8 8v18" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".9"/><path d="M182 196v18a8 8 0 0 1-8 8h-18" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".9"/><path d="M44 222H26a8 8 0 0 1-8-8v-18" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+</g>
+</svg>

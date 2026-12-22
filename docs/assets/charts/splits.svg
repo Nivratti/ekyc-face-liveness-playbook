@@ -1,0 +1,114 @@
+<svg class="pb-svg" viewBox="0 0 640 228" role="img" aria-label="Two ways to split photos of six people. With shuffled photos every person is in training and in test. With separated people each person is in one set only." xmlns="http://www.w3.org/2000/svg">
+<text class="strong" x="96" y="19" text-anchor="start">Photos shuffled</text>
+<text x="84" y="49" text-anchor="end">Person 1</text>
+<rect class="open series" x="96" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="121" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="146" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="171" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="196" y="36" width="17" height="17" rx="4"/>
+<rect class="open series" x="221" y="36" width="17" height="17" rx="4"/>
+<rect class="open series" x="246" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="271" y="36" width="17" height="17" rx="4"/>
+<text x="84" y="74" text-anchor="end">Person 2</text>
+<rect class="open series" x="96" y="61" width="17" height="17" rx="4"/>
+<rect class="open series" x="121" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="146" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="171" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="196" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="221" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="246" y="61" width="17" height="17" rx="4"/>
+<rect class="open series" x="271" y="61" width="17" height="17" rx="4"/>
+<text x="84" y="99" text-anchor="end">Person 3</text>
+<rect class="fill-series" x="96" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="121" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="146" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="171" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="196" y="86" width="17" height="17" rx="4"/>
+<rect class="open series" x="221" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="246" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="271" y="86" width="17" height="17" rx="4"/>
+<text x="84" y="124" text-anchor="end">Person 4</text>
+<rect class="fill-series" x="96" y="111" width="17" height="17" rx="4"/>
+<rect class="open series" x="121" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="146" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="171" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="196" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="221" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="246" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="271" y="111" width="17" height="17" rx="4"/>
+<text x="84" y="149" text-anchor="end">Person 5</text>
+<rect class="fill-series" x="96" y="136" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="121" y="136" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="146" y="136" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="171" y="136" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="196" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="221" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="246" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="271" y="136" width="17" height="17" rx="4"/>
+<text x="84" y="174" text-anchor="end">Person 6</text>
+<rect class="fill-series" x="96" y="161" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="121" y="161" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="146" y="161" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="171" y="161" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="196" y="161" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="221" y="161" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="246" y="161" width="17" height="17" rx="4"/>
+<rect class="open series" x="271" y="161" width="17" height="17" rx="4"/>
+<text x="96" y="204" text-anchor="start">6 of 6 in both sets</text>
+<text class="strong" x="430" y="19" text-anchor="start">People separated</text>
+<text x="418" y="49" text-anchor="end">Person 1</text>
+<rect class="fill-series" x="430" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="455" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="480" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="505" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="530" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="555" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="580" y="36" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="605" y="36" width="17" height="17" rx="4"/>
+<text x="418" y="74" text-anchor="end">Person 2</text>
+<rect class="fill-series" x="430" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="455" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="480" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="505" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="530" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="555" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="580" y="61" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="605" y="61" width="17" height="17" rx="4"/>
+<text x="418" y="99" text-anchor="end">Person 3</text>
+<rect class="fill-series" x="430" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="455" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="480" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="505" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="530" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="555" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="580" y="86" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="605" y="86" width="17" height="17" rx="4"/>
+<text x="418" y="124" text-anchor="end">Person 4</text>
+<rect class="fill-series" x="430" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="455" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="480" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="505" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="530" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="555" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="580" y="111" width="17" height="17" rx="4"/>
+<rect class="fill-series" x="605" y="111" width="17" height="17" rx="4"/>
+<text x="418" y="149" text-anchor="end">Person 5</text>
+<rect class="open series" x="430" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="455" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="480" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="505" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="530" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="555" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="580" y="136" width="17" height="17" rx="4"/>
+<rect class="open series" x="605" y="136" width="17" height="17" rx="4"/>
+<text x="418" y="174" text-anchor="end">Person 6</text>
+<rect class="open series" x="430" y="161" width="17" height="17" rx="4"/>
+<rect class="open series" x="455" y="161" width="17" height="17" rx="4"/>
+<rect class="open series" x="480" y="161" width="17" height="17" rx="4"/>
+<rect class="open series" x="505" y="161" width="17" height="17" rx="4"/>
+<rect class="open series" x="530" y="161" width="17" height="17" rx="4"/>
+<rect class="open series" x="555" y="161" width="17" height="17" rx="4"/>
+<rect class="open series" x="580" y="161" width="17" height="17" rx="4"/>
+<rect class="open series" x="605" y="161" width="17" height="17" rx="4"/>
+<text x="430" y="204" text-anchor="start">0 of 6 in both sets</text>
+</svg>
