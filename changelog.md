@@ -1,6 +1,30 @@
 # Changelog
 
-## Latest update
+## 2026-12-22: second edition
+
+### Site
+
+- moved from Material for MkDocs to Zensical, with the top bar and theme of the other docs sites
+- 100 overlapping pages became 48 in nine tabs, and all 99 old addresses forward to the new pages
+- 23 pages that contained only a title are written or merged
+- new: illustrations of every attack type, nine charts and three calculators
+- Mermaid diagrams are replaced, so pages load nothing from other servers
+- new checks for links, sections, redirects, images and charts run on every push
+
+### Corrections
+
+- removed invented statistics, bank case studies, prices, conversion rates and a return on investment of 80x; [real incidents](docs/attacks/incidents.md) with sources replace them
+- iBeta: levels, limits and effort follow the lab's own page, and a letter is no longer called a certificate
+- NIST: requirements come from SP 800-63A-4, and the PAD test of 2023 is described as closed
+- APCER and BPCER are no longer mixed with the error rates of a face match
+- challenges and pulse signals are no longer described as proof against live face swaps
+- injection attacks have their own pages and their own standard (CEN/TS 18099)
+- SafetyNet and bitcode are gone; Play Integrity and App Attest take their place
+- India: storage and transfer rules separate RBI from the data protection law
+- monitoring no longer shows APCER and BPCER for live traffic, which nobody can measure without labels
+- one score scale everywhere: 0 to 100, higher is more likely live
+
+## Before 2026-12: advanced pages
 
 - added `docs/12-fusion-and-meta-model.md`
 - added `docs/13-dataset-strategy.md`
@@ -20,7 +44,7 @@
 - extended MkDocs navigation for engineering, governance, troubleshooting, and architecture pages
 - updated `README.md`, `docs/index.md`, `docs/00-overview.md`, and `docs/11-advanced-topics.md` to link the new pages
 
-## Earlier latest update
+## Before 2026-12: practical pages
 
 - added `docs/05-real-world-examples.md`
 - added `docs/06-api-and-response-examples.md`

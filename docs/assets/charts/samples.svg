@@ -1,0 +1,32 @@
+<svg class="pb-svg" viewBox="0 0 640 300" role="img" aria-label="Highest true acceptance rate that still fits a test with no accepted attacks: 50 attacks 5.8%, 100 attacks 3.0%, 150 attacks 2.0%, 300 attacks 1.0%, 500 attacks 0.6%, 1000 attacks 0.3%, 3000 attacks 0.1%." xmlns="http://www.w3.org/2000/svg">
+<line class="grid" x1="158" y1="12" x2="158" y2="254"/>
+<text x="158" y="271" text-anchor="middle">0%</text>
+<line class="grid" x1="302" y1="12" x2="302" y2="254"/>
+<text x="302" y="271" text-anchor="middle">2%</text>
+<line class="grid" x1="446" y1="12" x2="446" y2="254"/>
+<text x="446" y="271" text-anchor="middle">4%</text>
+<line class="grid" x1="590" y1="12" x2="590" y2="254"/>
+<text x="590" y="271" text-anchor="middle">6%</text>
+<text class="strong" x="148" y="34" text-anchor="end">50 attacks</text>
+<g class="mark" data-tip="0 of 50 accepted: the true rate can still be 5.8%"><rect class="hit" x="158" y="14" width="418.7" height="30"/><path class="fill-series" d="M158 20H572.7q4 0 4 4V34q0 4 -4 4H158Z"/></g>
+<text class="strong" x="583.7" y="34" text-anchor="start">5.8%</text>
+<text class="strong" x="148" y="68" text-anchor="end">100 attacks</text>
+<g class="mark" data-tip="0 of 100 accepted: the true rate can still be 3.0%"><rect class="hit" x="158" y="48" width="212.5" height="30"/><path class="fill-series" d="M158 54H366.5q4 0 4 4V68q0 4 -4 4H158Z"/></g>
+<text class="strong" x="377.5" y="68" text-anchor="start">3.0%</text>
+<text class="strong" x="148" y="102" text-anchor="end">150 attacks</text>
+<g class="mark" data-tip="0 of 150 accepted: the true rate can still be 2.0%"><rect class="hit" x="158" y="82" width="142.4" height="30"/><path class="fill-series" d="M158 88H296.4q4 0 4 4V102q0 4 -4 4H158Z"/></g>
+<text class="strong" x="307.4" y="102" text-anchor="start">2.0%</text>
+<text class="strong" x="148" y="136" text-anchor="end">300 attacks</text>
+<g class="mark" data-tip="0 of 300 accepted: the true rate can still be 1.0%"><rect class="hit" x="158" y="116" width="71.5" height="30"/><path class="fill-series" d="M158 122H225.5q4 0 4 4V136q0 4 -4 4H158Z"/></g>
+<text class="strong" x="236.5" y="136" text-anchor="start">1.0%</text>
+<text class="strong" x="148" y="170" text-anchor="end">500 attacks</text>
+<g class="mark" data-tip="0 of 500 accepted: the true rate can still be 0.6%"><rect class="hit" x="158" y="150" width="43" height="30"/><path class="fill-series" d="M158 156H197q4 0 4 4V170q0 4 -4 4H158Z"/></g>
+<text class="strong" x="208" y="170" text-anchor="start">0.6%</text>
+<text class="strong" x="148" y="204" text-anchor="end">1,000 attacks</text>
+<g class="mark" data-tip="0 of 1,000 accepted: the true rate can still be 0.3%"><rect class="hit" x="158" y="184" width="24" height="30"/><path class="fill-series" d="M158 190H175.5q4 0 4 4V204q0 4 -4 4H158Z"/></g>
+<text class="strong" x="186.5" y="204" text-anchor="start">0.3%</text>
+<text class="strong" x="148" y="238" text-anchor="end">3,000 attacks</text>
+<g class="mark" data-tip="0 of 3,000 accepted: the true rate can still be 0.1%"><rect class="hit" x="158" y="218" width="24" height="30"/><path class="fill-series" d="M158 224H161.6q3.6 0 3.6 3.6V238.4q0 3.6 -3.6 3.6H158Z"/></g>
+<text class="strong" x="172.2" y="238" text-anchor="start">0.1%</text>
+<text x="374" y="291" text-anchor="middle">True rate that is still possible (95% confidence)</text>
+</svg>

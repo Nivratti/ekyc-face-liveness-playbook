@@ -1,0 +1,160 @@
+<svg class="pb-svg" viewBox="0 0 640 330" role="img" aria-label="Scatter of two model scores. Genuine people score high on both. One attack type fools model A only, another fools model B only." xmlns="http://www.w3.org/2000/svg">
+<line class="axis" x1="190" y1="284" x2="470" y2="284"/>
+<text x="182" y="288" text-anchor="end">0</text>
+<text x="190" y="302" text-anchor="middle">0</text>
+<line class="grid" x1="190" y1="217.5" x2="470" y2="217.5"/>
+<text x="182" y="221.5" text-anchor="end">25</text>
+<text x="260" y="302" text-anchor="middle">25</text>
+<line class="grid" x1="190" y1="151" x2="470" y2="151"/>
+<text x="182" y="155" text-anchor="end">50</text>
+<text x="330" y="302" text-anchor="middle">50</text>
+<line class="grid" x1="190" y1="84.5" x2="470" y2="84.5"/>
+<text x="182" y="88.5" text-anchor="end">75</text>
+<text x="400" y="302" text-anchor="middle">75</text>
+<line class="grid" x1="190" y1="18" x2="470" y2="18"/>
+<text x="182" y="22" text-anchor="end">100</text>
+<text x="470" y="302" text-anchor="middle">100</text>
+<g class="mark" data-tip="Genuine person: A 79, B 89"><circle class="hit" cx="410.3" cy="46.3" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="410.3" cy="46.3" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 88, B 85"><circle class="hit" cx="435" cy="57.9" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="435" cy="57.9" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 93, B 88"><circle class="hit" cx="451.2" cy="48.7" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="451.2" cy="48.7" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 88, B 95"><circle class="hit" cx="435.1" cy="30.7" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="435.1" cy="30.7" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 86, B 79"><circle class="hit" cx="431.2" cy="74.7" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="431.2" cy="74.7" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 79, B 85"><circle class="hit" cx="412.1" cy="58.7" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="412.1" cy="58.7" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 92, B 92"><circle class="hit" cx="448" cy="38.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="448" cy="38.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 94, B 95"><circle class="hit" cx="452.8" cy="30.4" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="452.8" cy="30.4" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 95, B 91"><circle class="hit" cx="457.3" cy="40.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="457.3" cy="40.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 95, B 92"><circle class="hit" cx="454.7" cy="40.6" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="454.7" cy="40.6" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 86, B 92"><circle class="hit" cx="430.6" cy="38.6" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="430.6" cy="38.6" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 90, B 87"><circle class="hit" cx="441" cy="52.3" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="441" cy="52.3" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 96, B 92"><circle class="hit" cx="459.4" cy="39" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="459.4" cy="39" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 87, B 88"><circle class="hit" cx="432.3" cy="50.1" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="432.3" cy="50.1" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 97, B 87"><circle class="hit" cx="461.2" cy="52.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="461.2" cy="52.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 93, B 91"><circle class="hit" cx="449.5" cy="40.6" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="449.5" cy="40.6" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 92, B 91"><circle class="hit" cx="447" cy="41" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="447" cy="41" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 87, B 85"><circle class="hit" cx="432.4" cy="56.6" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="432.4" cy="56.6" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 89, B 86"><circle class="hit" cx="437.8" cy="54.7" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="437.8" cy="54.7" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 93, B 95"><circle class="hit" cx="450.3" cy="32" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="450.3" cy="32" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 84, B 91"><circle class="hit" cx="424.3" cy="41.5" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="424.3" cy="41.5" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 83, B 84"><circle class="hit" cx="422.4" cy="61" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="422.4" cy="61" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 88, B 89"><circle class="hit" cx="436.6" cy="47.3" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="436.6" cy="47.3" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 87, B 64"><circle class="hit" cx="433.1" cy="113.7" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="433.1" cy="113.7" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 95, B 87"><circle class="hit" cx="455.4" cy="53.2" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="455.4" cy="53.2" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 86, B 92"><circle class="hit" cx="429.5" cy="39.9" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="429.5" cy="39.9" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 86, B 77"><circle class="hit" cx="430.2" cy="78" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="430.2" cy="78" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 92, B 91"><circle class="hit" cx="446.8" cy="43" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="446.8" cy="43" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 84, B 92"><circle class="hit" cx="425.6" cy="38.2" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="425.6" cy="38.2" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 91, B 80"><circle class="hit" cx="445.4" cy="70.7" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="445.4" cy="70.7" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 96, B 90"><circle class="hit" cx="458" cy="45" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="458" cy="45" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 82, B 91"><circle class="hit" cx="418.8" cy="42.6" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="418.8" cy="42.6" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 90, B 93"><circle class="hit" cx="442.1" cy="36.9" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="442.1" cy="36.9" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 80, B 93"><circle class="hit" cx="413.6" cy="36.2" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="413.6" cy="36.2" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 93, B 92"><circle class="hit" cx="451.6" cy="39.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="451.6" cy="39.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 92, B 94"><circle class="hit" cx="448.2" cy="33.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="448.2" cy="33.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 93, B 89"><circle class="hit" cx="449.4" cy="47" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="449.4" cy="47" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 84, B 93"><circle class="hit" cx="425.4" cy="35.6" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="425.4" cy="35.6" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 94, B 90"><circle class="hit" cx="452" cy="44.6" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="452" cy="44.6" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 90, B 92"><circle class="hit" cx="442.4" cy="39.5" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="442.4" cy="39.5" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 67, B 90"><circle class="hit" cx="378.7" cy="44.4" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="378.7" cy="44.4" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 68, B 90"><circle class="hit" cx="379.3" cy="45.4" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="379.3" cy="45.4" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 94, B 96"><circle class="hit" cx="452.7" cy="29.6" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="452.7" cy="29.6" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 87, B 91"><circle class="hit" cx="432.5" cy="42.9" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="432.5" cy="42.9" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 89, B 69"><circle class="hit" cx="439.1" cy="101.2" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="439.1" cy="101.2" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 93, B 88"><circle class="hit" cx="449.4" cy="49.2" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="449.4" cy="49.2" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 90, B 82"><circle class="hit" cx="441.2" cy="66.5" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="441.2" cy="66.5" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 89, B 89"><circle class="hit" cx="439.6" cy="47.7" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="439.6" cy="47.7" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 94, B 90"><circle class="hit" cx="454.5" cy="44.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="454.5" cy="44.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 98, B 86"><circle class="hit" cx="465.3" cy="55.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="465.3" cy="55.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 88, B 88"><circle class="hit" cx="436" cy="49.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="436" cy="49.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 84, B 95"><circle class="hit" cx="425.8" cy="32.3" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="425.8" cy="32.3" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 92, B 79"><circle class="hit" cx="448.5" cy="74.2" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="448.5" cy="74.2" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 90, B 94"><circle class="hit" cx="441.7" cy="35.3" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="441.7" cy="35.3" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 79, B 89"><circle class="hit" cx="411.7" cy="46.8" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="411.7" cy="46.8" r="4"/></g>
+<g class="mark" data-tip="Genuine person: A 88, B 97"><circle class="hit" cx="436.4" cy="27.2" r="9"/><circle class="dot fill-live" style="stroke-width:1" cx="436.4" cy="27.2" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 86, B 13"><circle class="hit" cx="431.4" cy="249.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="431.4" cy="249.4" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 79, B 35"><circle class="hit" cx="411.9" cy="190.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="411.9" cy="190.9" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 80, B 40"><circle class="hit" cx="414.1" cy="177.3" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="414.1" cy="177.3" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 70, B 14"><circle class="hit" cx="385.1" cy="245.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="385.1" cy="245.6" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 82, B 11"><circle class="hit" cx="419" cy="254.1" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="419" cy="254.1" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 82, B 22"><circle class="hit" cx="419.6" cy="226.5" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="419.6" cy="226.5" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 78, B 8"><circle class="hit" cx="409.4" cy="263.3" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="409.4" cy="263.3" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 91, B 30"><circle class="hit" cx="444.6" cy="204.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="444.6" cy="204.6" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 78, B 18"><circle class="hit" cx="408.8" cy="235.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="408.8" cy="235.6" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 58, B 25"><circle class="hit" cx="352.2" cy="217.2" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="352.2" cy="217.2" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 72, B 12"><circle class="hit" cx="391.9" cy="251.8" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="391.9" cy="251.8" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 94, B 8"><circle class="hit" cx="452.7" cy="261.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="452.7" cy="261.4" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 84, B 9"><circle class="hit" cx="424.3" cy="259.1" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="424.3" cy="259.1" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 67, B 9"><circle class="hit" cx="376.3" cy="260.3" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="376.3" cy="260.3" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 85, B 8"><circle class="hit" cx="428.9" cy="261.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="428.9" cy="261.9" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 79, B 22"><circle class="hit" cx="411.2" cy="225.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="411.2" cy="225.6" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 82, B 8"><circle class="hit" cx="420.7" cy="262" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="420.7" cy="262" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 92, B 17"><circle class="hit" cx="446.3" cy="239.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="446.3" cy="239.6" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 91, B 9"><circle class="hit" cx="445.3" cy="258.8" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="445.3" cy="258.8" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 92, B 8"><circle class="hit" cx="448.3" cy="262.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="448.3" cy="262.4" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 68, B 13"><circle class="hit" cx="379.5" cy="249.7" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="379.5" cy="249.7" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 81, B 18"><circle class="hit" cx="416.1" cy="236.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="416.1" cy="236.6" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 79, B 21"><circle class="hit" cx="411.8" cy="228" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="411.8" cy="228" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 91, B 12"><circle class="hit" cx="444.5" cy="253.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="444.5" cy="253.4" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 72, B 13"><circle class="hit" cx="390.6" cy="249.3" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="390.6" cy="249.3" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 88, B 23"><circle class="hit" cx="437.7" cy="223.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="437.7" cy="223.4" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 81, B 10"><circle class="hit" cx="416.7" cy="258" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="416.7" cy="258" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 83, B 24"><circle class="hit" cx="423.5" cy="219.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="423.5" cy="219.4" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 78, B 28"><circle class="hit" cx="408.2" cy="209.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="408.2" cy="209.9" r="4"/></g>
+<g class="mark" data-tip="Replay that fools model A: A 85, B 18"><circle class="hit" cx="428.1" cy="236" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="428.1" cy="236" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 12, B 90"><circle class="hit" cx="222.7" cy="44.2" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="222.7" cy="44.2" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 16, B 68"><circle class="hit" cx="235.1" cy="102.3" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="235.1" cy="102.3" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 23, B 79"><circle class="hit" cx="253.9" cy="74.5" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="253.9" cy="74.5" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 25, B 83"><circle class="hit" cx="261.3" cy="62.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="261.3" cy="62.4" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 12, B 83"><circle class="hit" cx="222.7" cy="62.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="222.7" cy="62.4" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 12, B 75"><circle class="hit" cx="224.9" cy="84.3" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="224.9" cy="84.3" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 16, B 87"><circle class="hit" cx="234.6" cy="51.3" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="234.6" cy="51.3" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 16, B 81"><circle class="hit" cx="235.7" cy="67.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="235.7" cy="67.4" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 12, B 86"><circle class="hit" cx="223.8" cy="55.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="223.8" cy="55.4" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 18, B 88"><circle class="hit" cx="240.1" cy="49.5" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="240.1" cy="49.5" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 19, B 93"><circle class="hit" cx="242.3" cy="36.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="242.3" cy="36.4" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 7, B 82"><circle class="hit" cx="210.3" cy="66.7" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="210.3" cy="66.7" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 20, B 88"><circle class="hit" cx="246.4" cy="50.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="246.4" cy="50.4" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 7, B 71"><circle class="hit" cx="210.7" cy="94.7" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="210.7" cy="94.7" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 15, B 89"><circle class="hit" cx="233.3" cy="48.2" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="233.3" cy="48.2" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 26, B 68"><circle class="hit" cx="261.8" cy="103.1" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="261.8" cy="103.1" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 17, B 89"><circle class="hit" cx="236.9" cy="46.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="236.9" cy="46.6" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 16, B 73"><circle class="hit" cx="234.7" cy="89.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="234.7" cy="89.6" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 11, B 70"><circle class="hit" cx="221.2" cy="97.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="221.2" cy="97.9" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 27, B 80"><circle class="hit" cx="264.7" cy="71" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="264.7" cy="71" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 13, B 75"><circle class="hit" cx="226" cy="85.5" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="226" cy="85.5" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 15, B 74"><circle class="hit" cx="231.3" cy="86.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="231.3" cy="86.4" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 10, B 82"><circle class="hit" cx="217.4" cy="66.5" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="217.4" cy="66.5" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 14, B 85"><circle class="hit" cx="229.6" cy="57.3" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="229.6" cy="57.3" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 17, B 89"><circle class="hit" cx="237.2" cy="46.5" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="237.2" cy="46.5" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 15, B 84"><circle class="hit" cx="233.2" cy="60.7" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="233.2" cy="60.7" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 17, B 75"><circle class="hit" cx="239" cy="83.8" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="239" cy="83.8" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 27, B 77"><circle class="hit" cx="264.4" cy="77.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="264.4" cy="77.9" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 7, B 90"><circle class="hit" cx="210.1" cy="45.7" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="210.1" cy="45.7" r="4"/></g>
+<g class="mark" data-tip="Mask that fools model B: A 21, B 77"><circle class="hit" cx="249.3" cy="77.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="249.3" cy="77.9" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 21, B 22"><circle class="hit" cx="250.2" cy="226.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="250.2" cy="226.6" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 19, B 7"><circle class="hit" cx="243.3" cy="265.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="243.3" cy="265.4" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 15, B 8"><circle class="hit" cx="230.8" cy="263.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="230.8" cy="263.9" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 10, B 10"><circle class="hit" cx="216.8" cy="257.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="216.8" cy="257.9" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 8, B 17"><circle class="hit" cx="213.5" cy="238.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="213.5" cy="238.4" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 9, B 18"><circle class="hit" cx="214.3" cy="235.4" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="214.3" cy="235.4" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 15, B 10"><circle class="hit" cx="230.7" cy="258.5" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="230.7" cy="258.5" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 15, B 19"><circle class="hit" cx="230.7" cy="233.8" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="230.7" cy="233.8" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 23, B 12"><circle class="hit" cx="255.7" cy="253.2" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="255.7" cy="253.2" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 31, B 18"><circle class="hit" cx="275.5" cy="236.6" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="275.5" cy="236.6" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 25, B 6"><circle class="hit" cx="258.9" cy="267.2" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="258.9" cy="267.2" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 7, B 24"><circle class="hit" cx="210.9" cy="219.7" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="210.9" cy="219.7" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 12, B 17"><circle class="hit" cx="223" cy="239.1" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="223" cy="239.1" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 24, B 6"><circle class="hit" cx="257.5" cy="268" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="257.5" cy="268" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 17, B 33"><circle class="hit" cx="237" cy="195.8" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="237" cy="195.8" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 20, B 14"><circle class="hit" cx="245.8" cy="246.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="245.8" cy="246.9" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 18, B 13"><circle class="hit" cx="239.7" cy="248.5" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="239.7" cy="248.5" r="4"/></g>
+<g class="mark" data-tip="Printed photo: A 20, B 25"><circle class="hit" cx="245.1" cy="216.9" r="9"/><circle class="dot fill-spoof" style="stroke-width:1" cx="245.1" cy="216.9" r="4"/></g>
+<line class="ref" x1="313.2" y1="18" x2="470" y2="167"/>
+<text class="strong" x="482" y="165.6" text-anchor="start">Fused rule</text>
+<text x="482" y="71.2" text-anchor="start">Genuine people</text>
+<text x="482" y="236.1" text-anchor="start">Fools model</text>
+<text x="482" y="256.1" text-anchor="start">A only</text>
+<text x="146" y="60.6" text-anchor="end">Fools model</text>
+<text x="146" y="80.6" text-anchor="end">B only</text>
+<text x="330" y="322" text-anchor="middle">Model A score</text>
+<text x="146" y="155" text-anchor="end">Model B score</text>
+</svg>

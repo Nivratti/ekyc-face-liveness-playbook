@@ -1,0 +1,22 @@
+<svg class="pb-svg" viewBox="0 0 640 190" role="img" aria-label="Attack acceptance by type at one threshold: Printed photo 0.1%, Screen replay 3.6%, Mask 13.4%. The average is 5.7%." xmlns="http://www.w3.org/2000/svg">
+<line class="grid" x1="160" y1="24" x2="160" y2="142"/>
+<text x="160" y="160" text-anchor="middle">0%</text>
+<line class="grid" x1="303.3" y1="24" x2="303.3" y2="142"/>
+<text x="303.3" y="160" text-anchor="middle">5%</text>
+<line class="grid" x1="446.7" y1="24" x2="446.7" y2="142"/>
+<text x="446.7" y="160" text-anchor="middle">10%</text>
+<line class="grid" x1="590" y1="24" x2="590" y2="142"/>
+<text x="590" y="160" text-anchor="middle">15%</text>
+<text class="strong" x="150" y="51" text-anchor="end">Printed photo</text>
+<g class="mark" data-tip="Printed photo: 0.1% of attacks accepted"><rect class="hit" x="160" y="30" width="24" height="32"/><path class="fill-spoof" d="M160 36H161.3q1.3 0 1.3 1.3V54.7q0 1.3 -1.3 1.3H160Z"/></g>
+<text class="strong" x="169.6" y="51" text-anchor="start">0.1%</text>
+<text class="strong" x="150" y="89" text-anchor="end">Screen replay</text>
+<g class="mark" data-tip="Screen replay: 3.6% of attacks accepted"><rect class="hit" x="160" y="68" width="101.8" height="32"/><path class="fill-spoof" d="M160 74H257.8q4 0 4 4V90q0 4 -4 4H160Z"/></g>
+<text class="strong" x="268.8" y="89" text-anchor="start">3.6%</text>
+<text class="strong" x="150" y="127" text-anchor="end">Mask</text>
+<g class="mark" data-tip="Mask: 13.4% of attacks accepted"><rect class="hit" x="160" y="106" width="385.5" height="32"/><path class="fill-spoof" d="M160 112H541.5q4 0 4 4V128q0 4 -4 4H160Z"/></g>
+<text class="strong" x="552.5" y="127" text-anchor="start">13.4%</text>
+<line class="ref" x1="323.3" y1="18" x2="323.3" y2="142"/>
+<text x="329.3" y="26" text-anchor="start">Average 5.7%</text>
+<text x="375" y="180" text-anchor="middle">Attacks accepted</text>
+</svg>
