@@ -1,0 +1,35 @@
+<svg class="pb-svg" viewBox="0 0 640 312" role="img" aria-label="Genuine people refused per group with 95% intervals. The overall rate is 2.2%. Group D is clearly above the limit; group E has too few people to judge." xmlns="http://www.w3.org/2000/svg">
+<line class="grid" x1="150" y1="26" x2="150" y2="262"/>
+<text x="150" y="280" text-anchor="middle">0%</text>
+<line class="grid" x1="262.5" y1="26" x2="262.5" y2="262"/>
+<text x="262.5" y="280" text-anchor="middle">2%</text>
+<line class="grid" x1="375" y1="26" x2="375" y2="262"/>
+<text x="375" y="280" text-anchor="middle">4%</text>
+<line class="grid" x1="487.5" y1="26" x2="487.5" y2="262"/>
+<text x="487.5" y="280" text-anchor="middle">6%</text>
+<line class="grid" x1="600" y1="26" x2="600" y2="262"/>
+<text x="600" y="280" text-anchor="middle">8%</text>
+<line class="ref" x1="306.4" y1="18" x2="306.4" y2="262"/>
+<text x="312.4" y="24" text-anchor="start">Limit 2.8%</text>
+<text class="strong" x="140" y="50" text-anchor="end">Group A</text>
+<text x="140" y="70" text-anchor="end">3,000 people</text>
+<line class="line series" x1="227.7" y1="52" x2="281.7" y2="52"/>
+<g class="mark" data-tip="Group A: 1.8% refused, interval 1.4% to 2.3%"><circle class="hit" cx="251.2" cy="52" r="12"/><circle class="dot fill-series" cx="251.2" cy="52" r="4.5"/></g>
+<text class="strong" x="140" y="96" text-anchor="end">Group B</text>
+<text x="140" y="116" text-anchor="end">1,600 people</text>
+<line class="line series" x1="232.8" y1="98" x2="312.1" y2="98"/>
+<g class="mark" data-tip="Group B: 2.1% refused, interval 1.5% to 2.9%"><circle class="hit" cx="266" cy="98" r="12"/><circle class="dot fill-series" cx="266" cy="98" r="4.5"/></g>
+<text class="strong" x="140" y="142" text-anchor="end">Group C</text>
+<text x="140" y="162" text-anchor="end">2,200 people</text>
+<line class="line series" x1="240.6" y1="144" x2="309.1" y2="144"/>
+<g class="mark" data-tip="Group C: 2.1% refused, interval 1.6% to 2.8%"><circle class="hit" cx="270.2" cy="144" r="12"/><circle class="dot fill-series" cx="270.2" cy="144" r="4.5"/></g>
+<text class="strong" x="140" y="188" text-anchor="end">Group D</text>
+<text x="140" y="208" text-anchor="end">900 people</text>
+<line class="line series" x1="318.6" y1="190" x2="465.9" y2="190"/>
+<g class="mark" data-tip="Group D: 4.1% refused, interval 3.0% to 5.6%"><circle class="hit" cx="381.2" cy="190" r="12"/><circle class="dot fill-series" cx="381.2" cy="190" r="4.5"/></g>
+<text class="strong" x="140" y="234" text-anchor="end">Group E</text>
+<text x="140" y="254" text-anchor="end">120 people</text>
+<line class="line series" x1="198" y1="236" x2="549" y2="236"/>
+<g class="mark" data-tip="Group E: 2.5% refused, interval 0.9% to 7.1%"><circle class="hit" cx="290.6" cy="236" r="12"/><circle class="dot fill-series" cx="290.6" cy="236" r="4.5"/></g>
+<text x="375" y="303" text-anchor="middle">Genuine people refused</text>
+</svg>

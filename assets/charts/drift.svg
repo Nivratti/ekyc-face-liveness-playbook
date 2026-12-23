@@ -1,0 +1,51 @@
+<svg class="pb-svg" viewBox="0 0 640 260" role="img" aria-label="Daily retry rate. It stays near 6% for fifteen days, then jumps to about 11% after an app release and crosses the alert line at 7.5%." xmlns="http://www.w3.org/2000/svg">
+<line class="axis" x1="58" y1="206" x2="592" y2="206"/>
+<text x="50" y="210" text-anchor="end">0%</text>
+<line class="grid" x1="58" y1="143.3" x2="592" y2="143.3"/>
+<text x="50" y="147.3" text-anchor="end">5%</text>
+<line class="grid" x1="58" y1="80.7" x2="592" y2="80.7"/>
+<text x="50" y="84.7" text-anchor="end">10%</text>
+<line class="grid" x1="58" y1="18" x2="592" y2="18"/>
+<text x="50" y="22" text-anchor="end">15%</text>
+<text x="58" y="230" text-anchor="middle">Day 1</text>
+<text x="176.7" y="230" text-anchor="middle">Day 7</text>
+<text x="315.1" y="230" text-anchor="middle">Day 14</text>
+<text x="453.6" y="230" text-anchor="middle">Day 21</text>
+<text x="592" y="230" text-anchor="middle">Day 28</text>
+<line class="ref" x1="58" y1="112" x2="592" y2="112"/>
+<text x="64" y="105" text-anchor="start">Alert at 7.5%</text>
+<line class="axis" x1="344.8" y1="18" x2="344.8" y2="206"/>
+<text class="strong" x="337.8" y="28" text-anchor="end">App release</text>
+<path class="line series" d="M58 134.8L77.8 136.8L97.6 132.4L117.3 136L137.1 137.3L156.9 132.3L176.7 124.5L196.4 126.3L216.2 126.8L236 135L255.8 130.2L275.6 134.2L295.3 135.7L315.1 136.7L334.9 135.1L354.7 59.2L374.4 60.7L394.2 61L414 61.1L433.8 70.2L453.6 68.5L473.3 63.7L493.1 62.1L512.9 60.3L532.7 59.9L552.4 71.8L572.2 64L592 63"/>
+<g class="mark" data-tip="Day 1: 5.7% of sessions retried"><rect class="hit" x="48" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 2: 5.5% of sessions retried"><rect class="hit" x="67.8" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 3: 5.9% of sessions retried"><rect class="hit" x="87.6" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 4: 5.6% of sessions retried"><rect class="hit" x="107.3" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 5: 5.5% of sessions retried"><rect class="hit" x="127.1" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 6: 5.9% of sessions retried"><rect class="hit" x="146.9" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 7: 6.5% of sessions retried"><rect class="hit" x="166.7" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 8: 6.4% of sessions retried"><rect class="hit" x="186.4" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 9: 6.3% of sessions retried"><rect class="hit" x="206.2" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 10: 5.7% of sessions retried"><rect class="hit" x="226" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 11: 6.0% of sessions retried"><rect class="hit" x="245.8" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 12: 5.7% of sessions retried"><rect class="hit" x="265.6" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 13: 5.6% of sessions retried"><rect class="hit" x="285.3" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 14: 5.5% of sessions retried"><rect class="hit" x="305.1" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 15: 5.7% of sessions retried"><rect class="hit" x="324.9" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 16: 11.7% of sessions retried"><rect class="hit" x="344.7" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 17: 11.6% of sessions retried"><rect class="hit" x="364.4" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 18: 11.6% of sessions retried"><rect class="hit" x="384.2" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 19: 11.6% of sessions retried"><rect class="hit" x="404" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 20: 10.8% of sessions retried"><rect class="hit" x="423.8" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 21: 11.0% of sessions retried"><rect class="hit" x="443.6" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 22: 11.4% of sessions retried"><rect class="hit" x="463.3" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 23: 11.5% of sessions retried"><rect class="hit" x="483.1" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 24: 11.6% of sessions retried"><rect class="hit" x="502.9" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 25: 11.7% of sessions retried"><rect class="hit" x="522.7" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 26: 10.7% of sessions retried"><rect class="hit" x="542.4" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 27: 11.3% of sessions retried"><rect class="hit" x="562.2" y="18" width="20" height="188"/></g>
+<g class="mark" data-tip="Day 28: 11.4% of sessions retried"><rect class="hit" x="582" y="18" width="20" height="188"/></g>
+<circle class="dot fill-series" cx="592" cy="63" r="4.5"/>
+<text class="strong" x="592" y="51" text-anchor="end">11%</text>
+<text x="325" y="252" text-anchor="middle">Share of sessions that needed a retry</text>
+</svg>
